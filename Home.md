@@ -1,0 +1,1 @@
+spring.providers 貌似没有什么用，好像只是说明该starter提供了哪些功能，就是没有，或者随意填都对starter的功能没有影响
